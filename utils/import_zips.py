@@ -19,10 +19,13 @@ def _parse_args() -> argparse.Namespace:
 disa_to_shortname = {
     "RHEL_8": "rhel8",
     "RHEL_9": "rhel9",
+    "RHEL_10": "rhel10",
     "Apple_iOS-iPadOS_18": "ios18",
     "Apple_macOS_13": "macos13",
     "Apple_macOS_14": "macos14",
     "Apple_macOS_15": "macos15",
+    "Apple_macOS_26": "macos26",
+    "Apple_iOS-iPadOS_26": "ios26",
     "CAN_Ubuntu_20-04_LTS": "ubuntu2004",
     "CAN_Ubuntu_22-04_LTS": "ubuntu2204",
     "CAN_Ubuntu_24-04_LTS": "ubuntu2404",
@@ -37,6 +40,7 @@ disa_to_shortname = {
     "MS_Windows_Server_2016": "winserv2016",
     "MS_Windows_Server_2019": "winserv2019",
     "MS_Windows_Server_2022": "winserv2022",
+    "MS_Windows_Server_2025": "winserv2025",
     "Container_Platform": "srg-ctr",
     "Mainframe_Product": "srg-mainframe",
     "RH_OpenShift_Container_Platform_4-12": "ocp",
@@ -47,6 +51,8 @@ disa_to_shortname = {
     "API": "srg-api",
     "RGS_RKE2": "rke2",
     "Amazon_Linux_2023": "al2023",
+    "Web_Server": "srg-web-server",
+    "Domain_Name_System": "srg-dns",
 }
 
 

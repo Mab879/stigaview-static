@@ -3,29 +3,29 @@ body {
     margin: 0;
 }
 
-nav {
+.navbar {
     background-color: black;
     overflow: hidden;
 }
 
-nav a, nav a:visited {
+.navbar a, .navbar a:visited {
     float: left;
     display: block;
     color: #f2f2f2;
     text-align: center;
     padding: 0.5em;
-    text-decoration: none
+    text-decoration: none;
 }
 
-nav a:hover {
+.navbar a:hover {
     text-decoration-line: none;
 }
 
-nav ul {
+.navbar ul {
     display: inline;
 }
 
-nav li {
+.navbar li {
     display: inline;
     padding-left: 5px;
 }
@@ -47,7 +47,6 @@ nav li {
 
 table {
     border-collapse: collapse;
-    border: black 1px;
 }
 
 th, td {
@@ -78,11 +77,6 @@ th, td {
 .btn:hover {
     background-color: #1d4ed8;
     border-color: #1e40af;
-}
-
-.btn:focus {
-    outline: 2px solid transparent;
-    outline-offset: 2px;
 }
 
 .btn:focus {
@@ -313,12 +307,50 @@ em {
     }
 
     .filter-group label {
-        white-space: wrap;
+        white-space: normal;
     }
 
     .filters-container {
         flex-wrap: wrap;
     }
+}
+
+.breadcrumb-nav {
+    background-color: #f0f2f5;
+    border-bottom: 1px solid #dde1e7;
+    padding: 0.55rem 2rem;
+    font-size: 0.875rem;
+}
+
+.breadcrumb {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+}
+
+.breadcrumb-item + .breadcrumb-item::before {
+    content: "›";
+    padding: 0 0.45rem;
+    color: #999;
+    font-size: 1rem;
+    line-height: 1;
+}
+
+.breadcrumb-item a,
+.breadcrumb-item a:visited {
+    color: #0062cc;
+    text-decoration: none;
+}
+
+.breadcrumb-item a:hover {
+    text-decoration: underline;
+}
+
+.breadcrumb-item.active {
+    color: #555;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -327,7 +359,7 @@ em {
         background-color: #121212;
     }
 
-    nav {
+    .navbar {
         background-color: rgba(255, 255, 255, 0.1);
     }
 
@@ -340,7 +372,7 @@ em {
     }
 
     a:visited {
-        color: #5a04e0;
+        color: #b388ff;
     }
 
     th,
@@ -467,6 +499,24 @@ em {
         outline-offset: 2px;
         box-shadow: 0 0 0 3px rgba(96, 165, 250, 0.5);
     }
+
+    .breadcrumb-nav {
+        background-color: #1c1c1c;
+        border-bottom-color: #333;
+    }
+
+    .breadcrumb-item + .breadcrumb-item::before {
+        color: #666;
+    }
+
+    .breadcrumb-item a,
+    .breadcrumb-item a:visited {
+        color: #87cefa;
+    }
+
+    .breadcrumb-item.active {
+        color: #aaa;
+    }
 }
 
 .error_code {
@@ -487,4 +537,19 @@ em {
 
 #stig_id_column {
     width: 8em;
+}
+
+.alert {
+    border-radius: 0.25rem;
+    padding: 0.75em;
+}
+
+.alert-yellow {
+    background-color: lab(83.2664 8.65132 106.895);
+    border: 1px solid lab(32.3865 21.1273 38.5959);
+    color: oklch(25% 0.05 50);
+}
+
+.alert-yellow a {
+    color: oklch(35.9% 0.144 278.697);
 }
